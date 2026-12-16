@@ -26,3 +26,7 @@ points until systems are covered; stories keep the other half. Collection is
 local and deduplicated; final compile/upload Wed 2026-12-23, or sooner if Ben
 calls it. Educational only, not medical advice; needling is practitioner-only;
 traditional maps are labelled traditional vs proven.
+
+## Batch 2 (2026-12-15 evening)
+- `pressure-points.jsonl` — unified 187 point records (58 starter + 30 from 15-min runs + 99 batch-2 meridian/world-system sweep), deduplicated.
+- `phase2-stories-batch.jsonl` — 30 new public-web stories from phase-2 runs.
