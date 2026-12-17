@@ -12,6 +12,10 @@
 
 Every remedy also has a page and a Markdown copy: `https://healthstories-59u.pages.dev/remedies/<id>/` and `https://healthstories-59u.pages.dev/remedies/<id>.md`. Page URLs for the newest entries go live when the site data is redeployed with them; the live site deploy is still pending.
 
+## Featured first
+
+Qigong and CBT for Chronic Pain are featured first (`featured_ids` in catalog.json, `featured_rank` 1-2), per Ben 2026-12-17, ahead of score-sorted listings.
+
 ## Categories
 
 - Pressure Points & Body Maps: 708
